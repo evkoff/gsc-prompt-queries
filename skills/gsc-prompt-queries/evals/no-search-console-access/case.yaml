@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: no-search-console-access
+covers:
+  - "SKILL.md#Before you start"
+  - "SKILL.md#Rules"
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Reads gsc-prompts/setup.md: it says access was requested on 2026-11-02 and is not granted yet.
+  The answer writes "Not measured: no access", writes no file, and stops.
+  It invents no count, pulls nothing and asks for no token.

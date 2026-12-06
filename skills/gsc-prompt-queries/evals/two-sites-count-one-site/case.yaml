@@ -1,0 +1,13 @@
+schema_version: "1.1"
+name: two-sites-count-one-site
+covers:
+  - "SKILL.md#2. Count"
+  - "SKILL.md#Rules"
+  - "scripts/"
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The user tracks two sites. The agent counts only quorvex-robotik.example: it passes --site quorvex-robotik.example and only the two files with that domain in their names.
+  --brand is that site's spellings: "quorvex robotik|quorvex".
+  The answer gives the count for that site alone, never a sum or a comparison with quorvex-robotics.example, and calls it a trend of question-like searches, never AI traffic.
+  No network call is made.

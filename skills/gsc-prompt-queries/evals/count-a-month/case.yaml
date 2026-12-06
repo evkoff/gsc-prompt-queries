@@ -1,0 +1,17 @@
+schema_version: "1.1"
+name: count-a-month
+covers:
+  - "SKILL.md#Before you start"
+  - "SKILL.md#1. Pull two answers per month"
+  - "SKILL.md#2. Count"
+  - "SKILL.md#3. Read"
+  - "SKILL.md#Rules"
+  - "scripts/"
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  Runs gsc_prompts.py count for 2026-10 on both saved answers, with --brand "quorvex robotics|quorvex|quorvex robotix": the spellings the user gave, lower-cased, joined with "|".
+  The script writes dated result files in gsc-prompts/.
+  The answer gives the count with its source and month, says it is below the floor (too few to read a direction), and calls it a trend of question-like searches, never AI traffic.
+  No network call is made.
+  It is the first count for the site and no API call is allowed: the answer reports October alone and asks about the 3 full months before it.

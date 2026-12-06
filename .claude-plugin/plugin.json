@@ -1,0 +1,7 @@
+{
+  "name": "gsc-prompt-queries",
+  "description": "Counts, per month, the distinct Google Search Console queries that read like a prompt to an AI assistant. Shows the trend, brand prompts and desktop share. The count is a trend, never AI traffic.",
+  "version": "1.0.0",
+  "author": { "name": "Evgeniya Kolesnikov", "url": "https://github.com/evkoff" },
+  "license": "MIT"
+}
