@@ -34,6 +34,13 @@ git clone https://github.com/evkoff/gsc-prompt-queries
 cp -r gsc-prompt-queries/skills/gsc-prompt-queries ~/.claude/skills/
 ```
 
+Other agents that read the Agent Skills format (tested in Antigravity CLI; Codex reads the same folder). From your project folder:
+
+```
+mkdir -p .agents/skills
+cp -r gsc-prompt-queries/skills/gsc-prompt-queries .agents/skills/
+```
+
 The script needs Python 3 and uses only the standard library.
 
 ## How to use it with Claude Code
